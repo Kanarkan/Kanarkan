@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Muhamad Arkan Hafiz Al Hisyam 👋
 
-<!--
-**Kanarkan/Kanarkan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Photographer & Videographer | Visual Storyteller**
+Based in Purwakarta & Bandung, West Java, Indonesia
 
-Here are some ideas to get you started:
+I create commercial and documentary visuals that help people and brands tell their stories — from newborn and graduation sessions to prewedding, events, travel, and social documentation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+- 🎓 Bachelor of Fine Arts (S1 Seni Rupa), Telkom University — GPA 3.88
+- 📸 2+ years of commercial photography experience
+- 👶 Co-founder & lead photographer for newborn sessions — 34 sessions completed
+- 🎬 Director of Photography / camera operator on film productions, including the cultural documentary *Tradisi Nyepuh* (2026)
+- 🏛️ Internship experience at Grey Art Gallery (MBKM program)
+- 🌱 Interested in event, travel, tourism, and social/photojournalism documentation
+
+## What I do
+- Studio & portrait photography — newborn, graduation, prewedding, engagement, family
+- Event & travel documentation
+- Documentary and short-form video (Reels/TikTok)
+- Photo & video editing
+
+## Tools
+Adobe Lightroom · DaVinci Resolve · CapCut · Canva
+Cameras: Fujifilm · Sony · Canon · Lumix
+
+## Portfolio & contact
+- Behance: https://www.behance.net/arkanhafiz1
+- Instagram: @aeterna.memoria · @dreamy.born
+- LinkedIn: linkedin.com/in/arkanhafiz
+- Video portfolio: Google Drive "Porto Video" (link ada di Behance/LinkedIn)
+
+> Open to photographer/videographer opportunities, freelance projects, and collaborations.
