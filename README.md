@@ -20,13 +20,13 @@ I create commercial and documentary visuals that help people and brands tell the
 - Photo & video editing
 
 ## Tools
-Adobe Lightroom · DaVinci Resolve · CapCut · Canva
+Adobe Lightroom · DaVinci Resolve · CapCut · Canva 
 Cameras: Fujifilm · Sony · Canon · Lumix
 
 ## Portfolio & contact
 - Behance: https://www.behance.net/arkanhafiz1
 - Instagram: @hfzalhsym · @arknhfz · @dreamyborn · @aeternaamemoria
 - LinkedIn: linkedin.com/in/arkanhafiz
-- Video portfolio: Google Drive "Porto Video" (link ada di Behance/LinkedIn)
+- Video portfolio: [Google Drive "Porto Video"](https://drive.google.com/drive/folders/1LUuUJYPZWMrMCVv9THvUeTXWHF--UUrB?usp=drive_link)
 
 > Open to photographer/videographer opportunities, freelance projects, and collaborations.
