@@ -25,7 +25,7 @@ Cameras: Fujifilm · Sony · Canon · Lumix
 
 ## Portfolio & contact
 - Behance: https://www.behance.net/arkanhafiz1
-- Instagram: @aeterna.memoria · @dreamy.born
+- Instagram: @hfzalhsym · @arknhfz · @dreamyborn · @aeternaamemoria
 - LinkedIn: linkedin.com/in/arkanhafiz
 - Video portfolio: Google Drive "Porto Video" (link ada di Behance/LinkedIn)
 
